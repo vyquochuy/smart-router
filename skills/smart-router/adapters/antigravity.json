@@ -1,0 +1,8 @@
+{
+  "agent": "antigravity",
+  "mode": "deduplicate_secondary",
+  "source_of_truth": "~/.agents/skills",
+  "target_dir": "~/.gemini/antigravity/skills",
+  "preserve": [],
+  "notes": "Antigravity natively discovers ~/.agents/skills. Keep ~/.gemini/antigravity/skills free of duplicates so each Core skill loads once."
+}

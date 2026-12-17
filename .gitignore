@@ -1,0 +1,17 @@
+# Generated local registry (contains machine-specific paths)
+**/registry.json
+registry.json
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

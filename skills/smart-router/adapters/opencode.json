@@ -1,0 +1,8 @@
+{
+  "agent": "opencode",
+  "mode": "junction_sync",
+  "source_of_truth": "~/.agents/skills",
+  "target_dir": "~/.config/opencode/skills",
+  "preserve": [],
+  "notes": "Syncs active Core skills into ~/.config/opencode/skills via directory junctions (Windows) or symlinks (macOS/Linux)."
+}
